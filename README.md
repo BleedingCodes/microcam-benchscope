@@ -1,4 +1,5 @@
-*AI SLOP*
+#*AI SLOP*
+
 > **Status: Beta**
 > Core bugs fixed. Modern editions (FFmpeg and PyAV) are stable for bench use.
 > Legacy versions in `/legacy` are preserved as development history — not for production use.
