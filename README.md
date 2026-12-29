@@ -1,4 +1,5 @@
-# *AI SLOP*
+
+# *DISCLOSURE: MADE WITH AI*
 
 > **Status: Beta**
 > Core bugs fixed. Modern editions (FFmpeg and PyAV) are stable for bench use.
