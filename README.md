@@ -204,3 +204,6 @@ RECOMMENDED HARDWARE
 - HDMI digital microscopes
 - USB microscopes
 - Linux systems with V4L2 support
+
+---
+Copyright (c) 2026 Michael Rivera
